@@ -1,0 +1,6 @@
+{
+  "name": "Cultural Roots, Youth Voices",
+  "description": "A Trilateral Youth Cultural Story Lab — An interactive 3D classical East Asian cultural courtyard connecting youth from China, Japan, and South Korea.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
